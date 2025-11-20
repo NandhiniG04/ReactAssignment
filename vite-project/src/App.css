@@ -1,0 +1,45 @@
+.app-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: rgb(247, 189, 175);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgb(179, 98, 142);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  color:white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.15);
+  background-color:rgb(204, 100, 157) ;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.search-box {
+  width: 300px;
+  padding: 10px;
+  margin: 20px auto;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
